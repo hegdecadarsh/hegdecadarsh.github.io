@@ -3,6 +3,6 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://hegdecadarsh.github.io',
-  base: '/adarshhegde',
+  base: '/',
   integrations: [sitemap()],
 });
