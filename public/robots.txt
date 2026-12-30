@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hegdecadarsh.github.io/adarsh-personal-site/sitemap-index.xml

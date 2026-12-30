@@ -1,0 +1,25 @@
+# Adarsh Hegde
+
+> Enterprise Data & AI Architect focused on trusted data platforms and production-ready Agentic AI systems.
+
+## Expertise
+- Snowflake data architecture and engineering
+- Data Vault 2.0, dbt and enterprise data modeling
+- Data governance, security and data quality
+- Retrieval-augmented generation (RAG) and agentic AI
+- Python, FastAPI, AWS and Azure
+
+## Projects
+- DataOps Agent: a multi-agent workflow for diagnosing data pipeline failures and proposing governed remediations.
+- AgenticFlow: an enterprise data and agent control-plane concept.
+- AI Data Readiness Assessment: a framework for evaluating data foundations for enterprise AI.
+
+## Writing
+Technical articles on enterprise data architecture, Snowflake, AI readiness and agentic systems are published through DataToAI.
+
+## Profiles
+- LinkedIn: https://www.linkedin.com/in/adarsh-hegde/
+- GitHub: https://github.com/hegdecadarsh
+- Substack: https://thedatatoai.substack.com/
+- Medium: https://medium.com/@hegdecadarsh
+- Mentoring: https://topmate.io/adarsh_hegde/?utm_source=chatgpt.com
